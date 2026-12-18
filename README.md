@@ -19,7 +19,7 @@ Las notificaciones son **unidireccionales** hoy: el usuario recibe el mensaje en
 - Las siguientes variables de entorno definidas en `~/.zshrc`:
 
 ```bash
-export JARVIS_NOTIFY="$HOME/Documents/jarvis-notify"
+export JARVIS_NOTIFY="$HOME/Developer/ai-tools/jarvis-notify"
 export JARVIS_TELEGRAM_TOKEN="<tu-token>"
 export JARVIS_TELEGRAM_CHAT_ID="<tu-chat-id>"
 ```
@@ -28,7 +28,7 @@ export JARVIS_TELEGRAM_CHAT_ID="<tu-chat-id>"
 
 1. Clonar el repo:
    ```bash
-   git clone https://github.com/raulAdasme/jarvis-notify.git ~/Documents/jarvis-notify
+   git clone https://github.com/raulAdasme/jarvis-notify.git ~/Developer/ai-tools/jarvis-notify
    ```
 
 2. Configurar variables de entorno en `~/.zshrc` (ver Requisitos arriba) y recargar:
